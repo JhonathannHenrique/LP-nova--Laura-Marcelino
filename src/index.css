@@ -1,0 +1,114 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Montserrat", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Playfair Display", ui-serif, Georgia, serif;
+
+  --color-cream: #fffbf6;
+  --color-paper: #faf6f1;
+  --color-sand: #e6e4e1;
+  --color-blush: #ead5dc;
+  --color-blush-light: #f5e9ed;
+  --color-mauve: #a47988;
+  --color-mauve-dark: #8a5f6d;
+  --color-mauve-light: #c39fac;
+  --color-ink: #221d1c;
+  --color-ink-soft: #514846;
+  --color-accent: #db2777;
+  --color-accent-dark: #be185d;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--color-cream);
+  color: var(--color-ink);
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+  background-color: var(--color-blush);
+  color: var(--color-ink);
+}
+
+/* ---------- Hero orbit ---------- */
+
+.orbit-stage {
+  position: relative;
+  width: min(92vw, 620px);
+  aspect-ratio: 1 / 1;
+}
+
+.orbit-ring {
+  position: absolute;
+  inset: 0;
+  border-radius: 9999px;
+}
+
+.orbit-ring--spin {
+  animation: orbit-spin 90s linear infinite;
+}
+
+.orbit-item {
+  --orbit-size: clamp(60px, 15vw, 106px);
+  --orbit-height: calc(var(--orbit-size) * 1.22);
+  --orbit-radius: clamp(122px, 35vw, 236px);
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: var(--orbit-size);
+  height: var(--orbit-height);
+  margin-top: calc(var(--orbit-height) / -2);
+  margin-left: calc(var(--orbit-size) / -2);
+  transform: rotate(var(--orbit-angle, 0deg)) translateX(var(--orbit-radius))
+    rotate(calc(var(--orbit-angle, 0deg) * -1));
+}
+
+.orbit-item__counter-spin {
+  animation: orbit-spin-reverse 90s linear infinite;
+  width: 100%;
+  height: 100%;
+}
+
+@keyframes orbit-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes orbit-spin-reverse {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(-360deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .orbit-ring--spin,
+  .orbit-item__counter-spin {
+    animation: none;
+  }
+}
+
+.fade-up {
+  animation: fade-up 0.7s ease both;
+}
+
+@keyframes fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
