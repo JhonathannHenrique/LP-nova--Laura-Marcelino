@@ -73,8 +73,10 @@ export default function Contact() {
           <div className="absolute -bottom-4 -right-4 h-full w-full rounded-[2rem] bg-blush-light" />
           <img
             src="/img/laura-contact.jpg"
-            alt="Laura Marcelino"
+            alt="Laura Marcelino, Social Media e Storymaker em Joinville/SC"
             className="relative aspect-[4/5] w-full rounded-[2rem] object-cover shadow-xl"
+            loading="lazy"
+            decoding="async"
           />
         </div>
       </div>

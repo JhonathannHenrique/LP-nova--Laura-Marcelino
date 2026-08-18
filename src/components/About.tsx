@@ -8,6 +8,8 @@ export default function About() {
             src="/img/laura-about.jpg"
             alt="Laura Marcelino registrando um evento"
             className="relative aspect-[4/5] w-full rounded-[2rem] object-cover shadow-xl"
+            loading="lazy"
+            decoding="async"
           />
         </div>
 
