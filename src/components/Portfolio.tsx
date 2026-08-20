@@ -85,19 +85,19 @@ export default function Portfolio() {
                 <div className="grid grid-cols-3 grid-rows-2 gap-0.5 bg-white/40 p-0.5">
                   <img
                     src={p.images[0]}
-                    alt={`${p.title} — foto 1`}
+                    alt={`${p.title} — ${p.description}`}
                     className="col-span-2 row-span-2 h-full w-full object-cover"
                     loading="lazy"
                   />
                   <img
                     src={p.images[1]}
-                    alt={`${p.title} — foto 2`}
+                    alt={`${p.title} — ${p.tag}`}
                     className="aspect-square w-full object-cover"
                     loading="lazy"
                   />
                   <img
                     src={p.images[2]}
-                    alt={`${p.title} — foto 3`}
+                    alt={`${p.title} — ${p.tag}`}
                     className="aspect-square w-full object-cover"
                     loading="lazy"
                   />
@@ -106,13 +106,13 @@ export default function Portfolio() {
                 <div className="grid grid-cols-2 gap-0.5 bg-white/40 p-0.5">
                   <img
                     src={p.images[0]}
-                    alt={`${p.title} — foto 1`}
+                    alt={`${p.title} — ${p.description}`}
                     className="aspect-[4/5] w-full object-cover"
                     loading="lazy"
                   />
                   <img
                     src={p.images[1]}
-                    alt={`${p.title} — foto 2`}
+                    alt={`${p.title} — ${p.tag}`}
                     className="aspect-[4/5] w-full object-cover"
                     loading="lazy"
                   />

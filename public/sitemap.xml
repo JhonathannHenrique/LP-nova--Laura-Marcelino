@@ -1,9 +1,122 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://lauramarcelino.com.br/</loc>
-    <lastmod>2026-08-18</lastmod>
+    <lastmod>2026-08-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
+
+    <image:image>
+      <image:loc>https://lauramarcelino.com.br/img/laura-about.jpg</image:loc>
+      <image:title>Laura Marcelino — Social Media e Storymaker em Joinville/SC</image:title>
+      <image:caption>Laura Marcelino registrando um evento</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://lauramarcelino.com.br/img/laura-contact.jpg</image:loc>
+      <image:title>Laura Marcelino — Social Media e Storymaker em Joinville/SC</image:title>
+      <image:caption>Laura Marcelino, Social Media e Storymaker em Joinville/SC</image:caption>
+    </image:image>
+
+    <image:image>
+      <image:loc>https://lauramarcelino.com.br/img/orbit/orbit-1.jpg</image:loc>
+      <image:caption>Cobertura de evento por Laura Marcelino, Social Media e Storymaker em Joinville/SC</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://lauramarcelino.com.br/img/orbit/orbit-2.jpg</image:loc>
+      <image:caption>Cobertura de evento por Laura Marcelino, Social Media e Storymaker em Joinville/SC</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://lauramarcelino.com.br/img/orbit/orbit-3.jpg</image:loc>
+      <image:caption>Cobertura de evento por Laura Marcelino, Social Media e Storymaker em Joinville/SC</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://lauramarcelino.com.br/img/orbit/orbit-4.jpg</image:loc>
+      <image:caption>Cobertura de evento por Laura Marcelino, Social Media e Storymaker em Joinville/SC</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://lauramarcelino.com.br/img/orbit/orbit-5.jpg</image:loc>
+      <image:caption>Cobertura de evento por Laura Marcelino, Social Media e Storymaker em Joinville/SC</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://lauramarcelino.com.br/img/orbit/orbit-6.jpg</image:loc>
+      <image:caption>Cobertura de evento por Laura Marcelino, Social Media e Storymaker em Joinville/SC</image:caption>
+    </image:image>
+
+    <image:image>
+      <image:loc>https://lauramarcelino.com.br/img/portfolio/alyssa-1.jpg</image:loc>
+      <image:title>Alyssa 2 Anos</image:title>
+      <image:caption>Cobertura completa de aniversário infantil, com fotos espontâneas e reels que capturaram cada detalhe da festa.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://lauramarcelino.com.br/img/portfolio/alyssa-2.jpg</image:loc>
+      <image:title>Alyssa 2 Anos</image:title>
+      <image:caption>Fotos espontâneas · Reels + momentos</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://lauramarcelino.com.br/img/portfolio/alyssa-3.jpg</image:loc>
+      <image:title>Alyssa 2 Anos</image:title>
+      <image:caption>Fotos espontâneas · Reels + momentos</image:caption>
+    </image:image>
+
+    <image:image>
+      <image:loc>https://lauramarcelino.com.br/img/portfolio/cha-revelacao-1.jpg</image:loc>
+      <image:title>Chá Revelação</image:title>
+      <image:caption>Registro emotivo de um chá revelação, com edição em trend para valorizar o momento da descoberta.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://lauramarcelino.com.br/img/portfolio/cha-revelacao-2.jpg</image:loc>
+      <image:title>Chá Revelação</image:title>
+      <image:caption>Reels geral · Trend</image:caption>
+    </image:image>
+
+    <image:image>
+      <image:loc>https://lauramarcelino.com.br/img/portfolio/marcia-regina-1.jpg</image:loc>
+      <image:title>Márcia Regina Acessórios</image:title>
+      <image:caption>Produção de fotos de produto e reels para uma marca de acessórios, com direção de imagem e still de detalhes.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://lauramarcelino.com.br/img/portfolio/marcia-regina-2.jpg</image:loc>
+      <image:title>Márcia Regina Acessórios</image:title>
+      <image:caption>Fotos · Reels</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://lauramarcelino.com.br/img/portfolio/marcia-regina-3.jpg</image:loc>
+      <image:title>Márcia Regina Acessórios</image:title>
+      <image:caption>Fotos · Reels</image:caption>
+    </image:image>
+
+    <image:image>
+      <image:loc>https://lauramarcelino.com.br/img/portfolio/mueller-vibes-1.jpg</image:loc>
+      <image:title>Mueller Vibes</image:title>
+      <image:caption>Cobertura em tempo real do evento The Dance Space, no shopping Mueller, com stories dinâmicos ao vivo.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://lauramarcelino.com.br/img/portfolio/mueller-vibes-2.jpg</image:loc>
+      <image:title>Mueller Vibes</image:title>
+      <image:caption>Reel Time</image:caption>
+    </image:image>
+
+    <image:image>
+      <image:loc>https://lauramarcelino.com.br/img/portfolio/kalu-1.jpg</image:loc>
+      <image:title>Kalu</image:title>
+      <image:caption>Ensaio fotográfico e reels de moda para a marca Kalu, com direção de still e cenas de produto.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://lauramarcelino.com.br/img/portfolio/kalu-2.jpg</image:loc>
+      <image:title>Kalu</image:title>
+      <image:caption>Fotos · Reels</image:caption>
+    </image:image>
+
+    <image:image>
+      <image:loc>https://lauramarcelino.com.br/img/portfolio/lnc-basketball-1.jpg</image:loc>
+      <image:title>LNC Basketball</image:title>
+      <image:caption>Cobertura em tempo real do All Star Game da Liga Norte de Basketball, com stories dinâmicos e takes estratégicos para reels.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://lauramarcelino.com.br/img/portfolio/lnc-basketball-2.jpg</image:loc>
+      <image:title>LNC Basketball</image:title>
+      <image:caption>Reel Time</image:caption>
+    </image:image>
   </url>
 </urlset>

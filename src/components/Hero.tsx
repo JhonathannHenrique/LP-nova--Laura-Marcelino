@@ -33,7 +33,9 @@ export default function Hero() {
             <OrbitPhoto
               key={src}
               src={src}
-              alt={`Registro fotográfico ${i + 1} por Laura Marcelino`}
+              alt={`Cobertura de evento por Laura Marcelino, Social Media e Storymaker em Joinville/SC — foto ${
+                i + 1
+              }`}
               angle={i * 60 + 30}
               tilt={ORBIT_TILTS[i]}
             />
