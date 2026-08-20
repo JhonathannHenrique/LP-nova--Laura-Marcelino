@@ -36,9 +36,12 @@
 
   <meta name="theme-color" content="#fffbf6" />
 
+  <link rel="icon" href="/favicon.ico" sizes="any" />
   <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
   <link rel="icon" href="/favicon-32x32.png" type="image/png" sizes="32x32" />
+  <link rel="icon" href="/favicon-48x48.png" type="image/png" sizes="48x48" />
   <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+  <link rel="manifest" href="/site.webmanifest" />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -49,49 +52,64 @@
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "ProfessionalService",
-    "name": "Laura Marcelino",
-    "url": "https://lauramarcelino.com.br/",
-    "image": "https://lauramarcelino.com.br/og-image.jpg",
-    "description": "Social Media e Storymaker em Joinville/SC. Planejamento estratégico, gestão de redes sociais, gravação de reels e cobertura de eventos em tempo real.",
-    "email": "lauramarcelino936@gmail.com",
-    "telephone": "+5547992924525",
-    "priceRange": "$$",
-    "address": {
-      "@type": "PostalAddress",
-      "addressLocality": "Joinville",
-      "addressRegion": "SC",
-      "addressCountry": "BR"
-    },
-    "areaServed": {
-      "@type": "State",
-      "name": "Santa Catarina"
-    },
-    "founder": {
-      "@type": "Person",
-      "name": "Laura Marcelino",
-      "jobTitle": "Social Media & Storymaker"
-    },
-    "sameAs": [
-      "https://instagram.com/laura_marcelino_",
-      "https://www.linkedin.com/in/laura-marcelino-7b325231b/"
-    ],
-    "makesOffer": [
+    "@graph": [
       {
-        "@type": "Offer",
-        "itemOffered": {
-          "@type": "Service",
-          "name": "Social Media",
-          "description": "Planejamento estratégico de conteúdo, gestão de calendário editorial, criação de artes e textos, gravação e edição de reels, análise de métricas."
-        }
+        "@type": "ProfessionalService",
+        "@id": "https://lauramarcelino.com.br/#business",
+        "name": "Laura Marcelino",
+        "url": "https://lauramarcelino.com.br/",
+        "image": "https://lauramarcelino.com.br/og-image.jpg",
+        "description": "Social Media e Storymaker em Joinville/SC. Planejamento estratégico, gestão de redes sociais, gravação de reels e cobertura de eventos em tempo real.",
+        "email": "lauramarcelino936@gmail.com",
+        "telephone": "+5547992924525",
+        "priceRange": "$$",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Joinville",
+          "addressRegion": "SC",
+          "addressCountry": "BR"
+        },
+        "areaServed": {
+          "@type": "State",
+          "name": "Santa Catarina"
+        },
+        "founder": { "@id": "https://lauramarcelino.com.br/#person" },
+        "sameAs": [
+          "https://instagram.com/laura_marcelino_",
+          "https://www.linkedin.com/in/laura-marcelino-7b325231b/"
+        ],
+        "makesOffer": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Social Media",
+              "description": "Planejamento estratégico de conteúdo, gestão de calendário editorial, criação de artes e textos, gravação e edição de reels, análise de métricas."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Storymaker / Cobertura de Eventos",
+              "description": "Cobertura de eventos como casamentos, aniversários, lançamentos e encontros corporativos, com Reel Time (stories em tempo real) e conteúdo pós-evento."
+            }
+          }
+        ]
       },
       {
-        "@type": "Offer",
-        "itemOffered": {
-          "@type": "Service",
-          "name": "Storymaker / Cobertura de Eventos",
-          "description": "Cobertura de eventos como casamentos, aniversários, lançamentos e encontros corporativos, com Reel Time (stories em tempo real) e conteúdo pós-evento."
-        }
+        "@type": "Person",
+        "@id": "https://lauramarcelino.com.br/#person",
+        "name": "Laura Marcelino",
+        "url": "https://lauramarcelino.com.br/",
+        "image": "https://lauramarcelino.com.br/og-image.jpg",
+        "jobTitle": "Social Media & Storymaker",
+        "description": "Estudante de Publicidade e Propaganda na IELUSC e Social Media em Joinville/SC, especializada em planejamento de conteúdo e cobertura de eventos em tempo real (Reel Time).",
+        "worksFor": { "@id": "https://lauramarcelino.com.br/#business" },
+        "sameAs": [
+          "https://instagram.com/laura_marcelino_",
+          "https://www.linkedin.com/in/laura-marcelino-7b325231b/"
+        ]
       }
     ]
   }

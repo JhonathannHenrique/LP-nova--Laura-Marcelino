@@ -1,0 +1,20 @@
+{
+  "name": "Laura Marcelino | Social Media & Storymaker",
+  "short_name": "Laura Marcelino",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#fffbf6",
+  "theme_color": "#fffbf6",
+  "icons": [
+    {
+      "src": "/favicon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/favicon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
