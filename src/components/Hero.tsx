@@ -43,20 +43,27 @@ export default function Hero() {
         </div>
 
         <div className="absolute inset-0 flex flex-col items-center justify-center text-center px-8">
-          <span className="mb-2 text-[10px] font-medium uppercase tracking-[0.3em] text-mauve sm:mb-3 sm:text-[11px] sm:tracking-[0.35em]">
-            Social Media &amp; Storymaker
-          </span>
-          <h1 className="font-display text-[11vw] italic leading-[0.95] text-ink sm:text-6xl md:text-7xl">
-            Laura
-            <br />
-            Marcelino
+          <h1 className="flex flex-col items-center">
+            <span className="mb-2 text-[10px] font-medium uppercase tracking-[0.3em] text-mauve sm:mb-3 sm:text-[11px] sm:tracking-[0.35em]">
+              Social Media &amp; Storymaker
+            </span>{" "}
+            <span className="font-display text-[11vw] italic leading-[0.95] text-ink sm:text-6xl md:text-7xl">
+              Laura <br />
+              Marcelino
+            </span>{" "}
+            <span className="mt-2 text-[10px] font-medium uppercase tracking-[0.3em] text-mauve sm:mt-3 sm:text-[11px] sm:tracking-[0.35em]">
+              em Joinville/SC
+            </span>
           </h1>
         </div>
       </div>
 
-      <p className="fade-up mt-10 max-w-md text-center text-sm text-ink-soft sm:text-base">
-        Transformando ideias em conteúdo, estratégia, criação e cobertura de
-        eventos com leveza, emoção e identidade.
+      <p className="fade-up mt-10 max-w-xl text-center text-sm text-ink-soft sm:text-base">
+        Sou social media e storymaker em Joinville/SC e transformo ideias em
+        conteúdo com leveza, emoção e identidade. Da captação à edição de
+        vídeo, do roteiro às trends, cuido das redes de pessoas e marcas que
+        querem mais visualizações e novos públicos. Atendo Joinville e região,
+        com orçamento gratuito pelo WhatsApp.
       </p>
 
       <div className="fade-up mt-8 flex flex-wrap items-center justify-center gap-4">
